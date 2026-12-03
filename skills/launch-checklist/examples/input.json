@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "id": "link",
+      "done": true
+    },
+    {
+      "id": "price",
+      "done": true
+    },
+    {
+      "id": "contact",
+      "done": true
+    }
+  ]
+}
